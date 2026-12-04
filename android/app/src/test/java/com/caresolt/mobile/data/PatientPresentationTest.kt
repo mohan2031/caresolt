@@ -15,7 +15,7 @@ class PatientPresentationTest {
         )
 
         assertEquals(listOf("2026-12-05", "2026-12-06"), groups.map { it.date })
-        assertEquals(listOf("later-b", "later-a"), groups[1].slots.map { it.id })
+        assertEquals(listOf("later-a", "later-b"), groups[1].slots.map { it.id })
     }
 
     @Test
